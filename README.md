@@ -18,9 +18,10 @@ Atualmente, desenvolvo projetos práticos e aprofundo meus conhecimentos em tecn
 
 ---
 
-<h2 align="center">🚀 Tecnologias e ferramentas</h2>
+<h2 align="left">🚀 Tecnologias e ferramentas</h2>
 
 <h3 align="center">Desenvolvimento Front-end</h3>
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="HTML, CSS, JavaScript, React e Vite" />
 </div>
