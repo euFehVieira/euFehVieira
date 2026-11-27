@@ -1,7 +1,7 @@
 
 <!-- BANNER SUPERIOR - MILES MORALES -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:8B0000,100:FF1E1E&height=200&section=header&text=Fernando%20Vieira&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Front-end%20Developer%20%7C%20UI%2FUX%20Designer&descSize=16&descAlignY=58" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:3F5BFF,100:00C9A7&height=200&section=header&text=Fernando%20Vieira&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Front-end%20Developer%20%7C%20UI%2FUX%20Designer&descSize=16&descAlignY=58" />
 </div>
 
 <!-- TEXTO ANIMADO ORIGINAL -->
