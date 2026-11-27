@@ -59,9 +59,6 @@
   <a href="https://github.com/euFehVieira/Pizzashop">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=Pizzashop&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/euFehVieira/PetCare">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=PetCare&theme=tokyonight&hide_border=true" />
-  </a>
 </div>
 
 
