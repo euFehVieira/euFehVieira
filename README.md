@@ -1,10 +1,10 @@
 
-<!-- BANNER SUPERIOR - MILES MORALES -->
+<!-- BANNER SUPERIOR ORIGINAL -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:3F5BFF,100:00C9A7&height=200&section=header&text=Fernando%20Vieira&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Front-end%20Developer%20%7C%20UI%2FUX%20Designer&descSize=16&descAlignY=58" />
 </div>
 
-<!-- TEXTO ANIMADO ORIGINAL -->
+<!-- TEXTO ANIMADO -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Transformando+ideias+em+interfaces.;Desenvolvendo+experi%C3%AAncias+digitais.;Sempre+aprendendo+e+evoluindo." alt="Apresentação animada" />
 </div>
@@ -45,19 +45,27 @@
 
 ---
 
-<!-- PROJETOS -->
+<!-- PROJETOS EM DESTAQUE -->
 <h2 align="center">💡 Projetos em destaque</h2>
 
 <div align="center">
 
+  <!-- JOGO LIMPO -->
   <a href="https://github.com/euFehVieira/jogo-limpo">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=tokyonight&hide_border=true" />
   </a>
 
+  <!-- E AGORA? -->
+  <a href="https://github.com/IAgoraApp">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F00FF,100:3F5BFF&height=150&section=header&text=E%20agora%3F&fontSize=35&fontColor=ffffff&desc=Projeto%20de%20autonomia%20e%20independ%C3%AAncia&descSize=13&descAlignY=75" />
+  </a>
+
+  <!-- PETCARE -->
   <a href="https://github.com/euFehVieira/PetCare">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=PetCare&theme=tokyonight&hide_border=true" />
   </a>
 
+  <!-- PIZZASHOP -->
   <a href="https://github.com/euFehVieira/Pizzashop">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=Pizzashop&theme=tokyonight&hide_border=true" />
   </a>
