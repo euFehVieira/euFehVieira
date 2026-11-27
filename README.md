@@ -1,12 +1,12 @@
 
-<!-- BANNER SUPERIOR -->
+<!-- BANNER SUPERIOR - MILES MORALES -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:8B0000,100:FF1E1E&height=200&section=header&text=Fernando%20Vieira&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Front-end%20Developer%20%7C%20UI%2FUX%20Designer&descSize=16&descAlignY=58" />
 </div>
 
-<!-- TEXTO ANIMADO -->
+<!-- TEXTO ANIMADO ORIGINAL -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF1E1E&center=true&vCenter=true&width=600&lines=Transformando+ideias+em+interfaces.;Desenvolvendo+experi%C3%AAncias+digitais.;Sempre+aprendendo+e+evoluindo." alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Transformando+ideias+em+interfaces.;Desenvolvendo+experi%C3%AAncias+digitais.;Sempre+aprendendo+e+evoluindo." alt="Apresentação animada" />
 </div>
 
 <!-- SOBRE MIM -->
@@ -28,19 +28,19 @@
 <h3 align="center">Desenvolvimento Front-end</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" />
 </div>
 
 <h3 align="center">Design e prototipação</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=figma" />
 </div>
 
 <h3 align="center">Ferramentas e estudos</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,java,mysql,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,java,mysql,vscode" />
 </div>
 
 ---
@@ -51,15 +51,15 @@
 <div align="center">
 
   <a href="https://github.com/euFehVieira/jogo-limpo">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=dark&bg_color=090909&title_color=FF1E1E&text_color=FFFFFF&icon_color=FF1E1E&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=tokyonight&hide_border=true" />
   </a>
 
   <a href="https://github.com/euFehVieira/PetCare">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=PetCare&theme=dark&bg_color=090909&title_color=FF1E1E&text_color=FFFFFF&icon_color=FF1E1E&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=PetCare&theme=tokyonight&hide_border=true" />
   </a>
 
   <a href="https://github.com/euFehVieira/Pizzashop">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=Pizzashop&theme=dark&bg_color=090909&title_color=FF1E1E&text_color=FFFFFF&icon_color=FF1E1E&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=Pizzashop&theme=tokyonight&hide_border=true" />
   </a>
 
 </div>
@@ -70,11 +70,9 @@
 <h2 align="center">📊 Estatísticas do GitHub</h2>
 
 <div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=euFehVieira&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&rank_icon=github" />
 
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=euFehVieira&show_icons=true&include_all_commits=true&theme=dark&bg_color=090909&title_color=FF1E1E&text_color=FFFFFF&icon_color=FF1E1E&hide_border=true&rank_icon=github" />
-
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euFehVieira&layout=compact&theme=dark&bg_color=090909&title_color=FF1E1E&text_color=FFFFFF&hide_border=true" />
-
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euFehVieira&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
@@ -83,18 +81,12 @@
 <h2 align="center">🎯 Atualmente</h2>
 
 <div align="center">
-
+  
   📚 Aprofundando conhecimentos em desenvolvimento Front-end.
-
-  <br>
 
   🎨 Estudando UI/UX Design e prototipação no Figma.
 
-  <br>
-
   💻 Desenvolvendo projetos para aprimorar minhas habilidades técnicas.
-
-  <br>
 
   🚀 Construindo meu caminho na área de tecnologia.
 
@@ -106,20 +98,18 @@
 <h2 align="center">🤝 Vamos nos conectar?</h2>
 
 <div align="center">
-
   <a href="https://github.com/euFehVieira" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-090909?style=for-the-badge&logo=github&logoColor=FF1E1E" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
   <a href="https://www.linkedin.com/in/perfilfernandovieira/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-090909?style=for-the-badge&logo=linkedin&logoColor=FF1E1E" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-
 </div>
 
 <br>
 
-<!-- RODAPÉ -->
+<!-- RODAPÉ ORIGINAL -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,50:8B0000,100:FF1E1E&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:3F5BFF,100:00C9A7&height=100&section=footer" />
 </div>
