@@ -48,42 +48,33 @@
 <!-- PROJETOS EM DESTAQUE -->
 
 
+
 <h2 align="center">💡 Projetos em destaque</h2>
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/euFehVieira/jogo-limpo">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=tokyonight&hide_border=true" />
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/IAgoraApp/frontend">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=IAgoraApp&repo=frontend&theme=tokyonight&hide_border=true" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/euFehVieira/ATtention">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=ATtention&theme=tokyonight&hide_border=true" />
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/euFehVieira/PetCare">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=PetCare&theme=tokyonight&hide_border=true" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="2">
-        <a href="https://github.com/euFehVieira/Pizzashop">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=Pizzashop&theme=tokyonight&hide_border=true" />
-        </a>
-      </td>
-    </tr>
-  </table>
+  <p>
+    <a href="https://github.com/euFehVieira/jogo-limpo">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=tokyonight&hide_border=true" width="400" height="150" />
+    </a>
+    <a href="https://github.com/IAgoraApp/frontend">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=IAgoraApp&repo=frontend&theme=tokyonight&hide_border=true" width="400" height="150" />
+    </a>
+  </p>
+
+  <p>
+    <a href="https://github.com/euFehVieira/ATtention">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=ATtention&theme=tokyonight&hide_border=true" width="400" height="150" />
+    </a>
+    <a href="https://github.com/euFehVieira/PetCare">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=PetCare&theme=tokyonight&hide_border=true" width="400" height="150" />
+    </a>
+  </p>
+
+  <p>
+    <a href="https://github.com/euFehVieira/Pizzashop">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=Pizzashop&theme=tokyonight&hide_border=true" width="400" height="150" />
+    </a>
+  </p>
 </div>
 
 ---
