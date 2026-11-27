@@ -43,11 +43,11 @@ Atualmente, desenvolvo projetos práticos e aprofundo meus conhecimentos em tecn
   <a href="https://github.com/euFehVieira/jogo-limpo">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=tokyonight&hide_border=true" alt="Projeto Jogo Limpo" />
   </a>
-  <a href="https://github.com/IAgoraApp/frontend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IAgoraApp&repo=frontend&theme=tokyonight&hide_border=true" alt="Projeto E agora?" />
-  </a>
   <a href="https://github.com/euFehVieira/Pizzashop">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=Pizzashop&theme=tokyonight&hide_border=true" alt="Projeto PizzaShop" />
+  </a>
+  <a href="https://github.com/IAgoraApp/frontend">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=IAgoraApp&repo=frontend&theme=tokyonight&hide_border=true" alt="Projeto E agora?" />
   </a>
 </div>
 
