@@ -56,9 +56,11 @@
   </a>
 
   <!-- E AGORA? -->
-  <a href="https://github.com/IAgoraApp">
-    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7F00FF,100:3F5BFF&height=150&section=header&text=E%20agora%3F&fontSize=35&fontColor=ffffff&desc=Projeto%20de%20autonomia%20e%20independ%C3%AAncia&descSize=13&descAlignY=75" />
-  </a>
+  
+<a href="https://github.com/IAgoraApp" target="_blank">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=IAgoraApp&repo=NOME_DO_REPOSITORIO&theme=tokyonight&hide_border=true" />
+</a>
+
 
   <!-- PETCARE -->
   <a href="https://github.com/euFehVieira/PetCare">
