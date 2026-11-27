@@ -18,19 +18,19 @@ Atualmente, desenvolvo projetos práticos e aprofundo meus conhecimentos em tecn
 
 ---
 
-## 🚀 Tecnologias e ferramentas
+<h2 align="center">🚀 Tecnologias e ferramentas</h2>
 
-### Desenvolvimento Front-end
+<h3 align="center">Desenvolvimento Front-end</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,vite" alt="HTML, CSS, JavaScript, React e Vite" />
 </div>
 
-### UI/UX Design e prototipação
+<h3 align="center">UI/UX Design e prototipação</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
 </div>
 
-### Ferramentas e conhecimentos complementares
+<h3 align="center">Ferramentas e conhecimentos complementares</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=git,github,java,mysql,vscode" alt="Git, GitHub, Java, MySQL e VS Code" />
 </div>
