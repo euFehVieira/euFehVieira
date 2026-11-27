@@ -55,13 +55,6 @@
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=tokyonight&hide_border=true" />
   </a>
 
-  <!-- E AGORA? -->
-  
-<a href="https://github.com/IAgoraApp" target="_blank">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=IAgoraApp&repo=NOME_DO_REPOSITORIO&theme=tokyonight&hide_border=true" />
-</a>
-
-
   <!-- PETCARE -->
   <a href="https://github.com/euFehVieira/PetCare">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=PetCare&theme=tokyonight&hide_border=true" />
