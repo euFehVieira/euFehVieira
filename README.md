@@ -33,7 +33,7 @@ Atualmente, desenvolvo projetos práticos e aprofundo meus conhecimentos em tecn
 
 <h3 align="center">Ferramentas e conhecimentos complementares</h3>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,java,mysql,vscode" alt="Git, GitHub, Java, MySQL e VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, Java, MySQL e VS Code" />
 </div>
 
 ---
