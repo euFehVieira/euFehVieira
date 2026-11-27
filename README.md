@@ -56,9 +56,6 @@
     <a href="https://github.com/euFehVieira/jogo-limpo">
       <img src="https://github-readme-stats.vercel.app/api/pin/?username=euFehVieira&repo=jogo-limpo&theme=tokyonight&hide_border=true" width="400" height="150" />
     </a>
-    <a href="https://github.com/IAgoraApp/frontend">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=IAgoraApp&repo=frontend&theme=tokyonight&hide_border=true" width="400" height="150" />
-    </a>
   </p>
 
   <p>
