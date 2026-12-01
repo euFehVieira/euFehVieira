@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Fernando Vieira**, estudante de tecnologia com foco em **Desenvolvimento Front-end e UI/UX Design**.
+Sou **Fernando Vieira**, estudante de tecnologia com foco em **Desenvolvimento Front-end**.
 
 Tenho interesse na construção de interfaces responsivas, acessíveis e intuitivas, trabalhando da prototipação à implementação. Busco combinar boas práticas de desenvolvimento, consistência visual e atenção à experiência do usuário.
 
