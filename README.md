@@ -67,7 +67,7 @@ Atualmente, desenvolvo projetos práticos e aprofundo meus conhecimentos em tecn
 
 - Aprimorando conhecimentos em **HTML, CSS, JavaScript e React**.
 - Desenvolvendo interfaces responsivas e componentes reutilizáveis.
-- Estudando **UI/UX Design**, prototipação e organização de interfaces no Figma.
+- Estudando prototipação e organização de interfaces no Figma.
 - Evoluindo por meio de projetos práticos e estudo contínuo.
 
 ---
