@@ -54,15 +54,6 @@ Atualmente, desenvolvo projetos práticos e aprofundo meus conhecimentos em tecn
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=euFehVieira&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&rank_icon=github" alt="Estatísticas do GitHub" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euFehVieira&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" />
-</div>
-
----
-
 ## 🎯 Atualmente
 
 - Aprimorando conhecimentos em **HTML, CSS, JavaScript e React**.
