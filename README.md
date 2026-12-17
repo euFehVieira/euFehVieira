@@ -10,7 +10,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Fernando Vieira**, estudante de **Engenharia de Software** (Descomplica) e e de **Desenvolvimento Web** no Instituto PROA.
+Sou **Fernando Vieira**, estudante de **Engenharia de Software** (Descomplica) e de **Desenvolvimento Web** no Instituto PROA.
 
 Tenho interesse na construção de interfaces responsivas, acessíveis e intuitivas, trabalhando da prototipação à implementação. Busco combinar boas práticas de desenvolvimento, consistência visual e atenção à experiência do usuário.
 
