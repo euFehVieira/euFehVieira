@@ -36,6 +36,10 @@ Atualmente, desenvolvo projetos práticos e aprofundo meus conhecimentos em tecn
   <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, Java, MySQL e VS Code" />
 </div>
 
+</br>
+
+> Algumas tecnologias fazem parte da minha trilha de aprendizado e não representam necessariamente experiência profissional.
+
 ---
 
 ## 💡 Projetos em destaque
